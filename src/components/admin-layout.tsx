@@ -34,6 +34,7 @@ const pageNames: { [key: string]: string } = {
   "/admin/customers": "Customers",
   "/admin/products": "Products",
   "/admin/orders": "Orders",
+  "/admin/telegram-orders": "Telegram Orders",
   "/admin/pos": "Point of Sale",
   "/admin/cashier": "Cashier",
 };
@@ -52,6 +53,7 @@ export function AdminLayout({ children }: { children: React.ReactNode }) {
           <span className="sr-only">Admin Panel</span>
         </Link>
         <h1 className="text-xl font-bold">{pageNames[pathname]}</h1>
+        <Link href="/admin/telegram-orders" className="text-xs sm:text-sm border rounded-lg px-2 py-1 hover:bg-accent">Telegram Orders</Link>
         <div className="relative ml-auto flex-1 md:grow-0">
           <SearchIcon className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
           <Input
